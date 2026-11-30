@@ -1,1 +1,85 @@
+ML-Based Biohydrogen Prediction through Photofermentation
 
+This repository contains the Python implementation and raw dataset used for machine learning-based prediction of biohydrogen production through photofermentation.
+
+Machine Learning Models
+
+The following machine learning algorithms are implemented:
+
+Multilayer Perceptron (MLP)
+
+Random Forest (RF)
+
+Support Vector Regression (SVR)
+
+Extreme Gradient Boosting (XGBoost)
+
+Dataset
+
+The dataset contains experimental parameters related to biohydrogen production, including:
+
+Species
+
+Substrate
+
+Concentration
+
+Time
+
+Optical density (OD620)
+
+Biomass
+
+Chlorophyll-a
+
+Acetic acid (C2)
+
+Biohydrogen production (H2)
+
+Methodology
+
+The workflow includes:
+
+Data preprocessing and feature encoding.
+
+Dataset splitting into training (70%), validation (15%), and testing (15%) sets.
+
+Bayesian hyperparameter optimization using 3-fold cross-validation.
+
+Model training and performance evaluation.
+
+Model interpretation using SHAP analysis.
+
+Visualization of model performance and feature importance.
+
+Repository Contents
+
+Data ML-Melanie Hydrogen.xlsx: Raw experimental dataset.
+
+ML_Biohydrogen_Prediction.py: Python script for data preprocessing, model optimization, prediction, evaluation, and interpretation.
+
+Requirements
+
+Install the required Python packages:
+
+pip install numpy pandas matplotlib seaborn scikit-learn xgboost scikit-optimize shap joblib openpyxl
+
+How to Run
+
+Download the raw dataset and Python script.
+
+Ensure both files are located in the same working directory.
+
+Update the dataset and output paths in the Python script if necessary.
+
+Run:
+
+python ML_Biohydrogen_Prediction.py
+
+Notes
+
+The raw dataset is provided for research and reproducibility purposes. Please cite the associated publication when using this dataset or methodology.
+
+License
+
+Please contact the repository owner for permission before reusing the dataset or code in other publications.
